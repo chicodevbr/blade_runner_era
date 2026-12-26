@@ -3,20 +3,24 @@
    Design System: Monolíticos, Concreto, Aço Escuro, Monocromia
    ========================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@700;800&family=VT323&display=swap');
-
 :root {
   --concrete-base: #0b0c0e;
   --panel-concrete: #121417;
   --panel-border: #2a2e33;
-  --text-primary: #e8ecf4; /* Texto principal bem nítido */
-  --text-dim: #aab2c0;      /* Texto secundário com alto contraste */
+  --text-primary: #e8ecf4;
+  --text-dim: #aab2c0;
   
   /* Darkwave & Industrial Accents */
   --accent-amber: #e59400;
   --accent-rust: #cc431a;
+  --accent-rust-text: #e8663a; /* Tom de ferrugem otimizado para texto com alto contraste (5.6:1) */
   --accent-cold: #9cb0cc;
-  --crt-glow: rgba(212, 136, 6, 0.15);
+  
+  /* Font Families */
+  --font-display: 'Share Tech Mono', monospace;
+  --font-text: 'IBM Plex Mono', monospace;
+  --font-title: 'Syne', sans-serif;
+  --font-digit: 'VT323', monospace;
 }
 
 * {
@@ -28,19 +32,23 @@
 body {
   background-color: var(--concrete-base);
   color: var(--text-primary);
-  font-family: 'Share Tech Mono', monospace;
+  font-family: var(--font-text);
+  font-weight: 400;
   min-height: 100vh;
-  letter-spacing: 0.06em;
+  letter-spacing: 0; /* Sem espaçamento excessivo em texto corrido */
   position: relative;
   overflow-x: hidden;
 }
 
-/* Textura CRT sutil para atmosfera */
+/* CRT Scanlines suaves (não cortam a leitura das letras) */
 .crt-overlay {
   position: fixed;
   top: 0; left: 0; width: 100%; height: 100%;
-  background: linear-gradient(rgba(18, 20, 23, 0) 60%, rgba(0, 0, 0, 0.25) 40%);
-  background-size: 100% 3px;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 3px,
+    rgba(0, 0, 0, 0.08) 3px 4px
+  );
   z-index: 999;
   pointer-events: none;
 }
@@ -84,7 +92,9 @@ body {
 }
 
 .meta-status {
-  font-size: 0.85rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
   color: var(--text-dim);
   display: flex;
   align-items: center;
@@ -111,7 +121,7 @@ body {
 }
 
 .glitch-title {
-  font-family: 'Syne', sans-serif;
+  font-family: var(--font-title);
   font-weight: 800;
   font-size: 2.4rem;
   color: #fff;
@@ -120,13 +130,15 @@ body {
 }
 
 .subtitle {
-  font-size: 0.9rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
   color: var(--accent-amber);
   margin-top: 4px;
 }
 
 .system-time {
-  font-family: 'VT323', monospace;
+  font-family: var(--font-digit);
   font-size: 1.8rem;
   color: var(--accent-cold);
   letter-spacing: 2px;
@@ -162,15 +174,16 @@ body {
   background: var(--concrete-base);
   border: 1px solid var(--panel-border);
   padding: 2px 12px;
-  font-size: 0.8rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
   color: var(--accent-cold);
-  letter-spacing: 2px;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 /* --- COUNTDOWN --- */
 .section-title {
-  font-family: 'Syne', sans-serif;
+  font-family: var(--font-title);
   font-size: 1.35rem;
   color: #fff;
   margin-bottom: 10px;
@@ -178,10 +191,10 @@ body {
 }
 
 .target-desc {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--text-dim);
   margin-bottom: 30px;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .countdown-display {
@@ -201,7 +214,7 @@ body {
 }
 
 .time-digit {
-  font-family: 'VT323', monospace;
+  font-family: var(--font-digit);
   font-size: 4rem;
   color: var(--accent-amber);
   display: block;
@@ -210,15 +223,16 @@ body {
 }
 
 .time-label {
-  font-size: 0.8rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
   color: var(--text-dim);
-  letter-spacing: 2px;
+  letter-spacing: 0.08em;
   margin-top: 8px;
   display: block;
 }
 
 .time-separator {
-  font-family: 'VT323', monospace;
+  font-family: var(--font-digit);
   font-size: 2.5rem;
   color: var(--text-dim);
 }
@@ -242,13 +256,15 @@ body {
 .progress-footer {
   display: flex;
   justify-content: space-between;
-  font-size: 0.85rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
   color: var(--text-dim);
 }
 
 .status-warning {
-  color: var(--accent-rust);
-  font-weight: bold;
+  color: var(--accent-rust-text);
+  font-weight: 600;
 }
 
 /* --- SIDEBAR & FEED --- */
@@ -259,7 +275,7 @@ body {
 }
 
 .panel-heading {
-  font-family: 'Syne', sans-serif;
+  font-family: var(--font-title);
   font-size: 1.15rem;
   color: #fff;
   margin-bottom: 15px;
@@ -269,7 +285,7 @@ body {
 }
 
 .manifesto-text {
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: var(--text-primary);
 }
@@ -301,25 +317,43 @@ body {
 .signal-meta {
   display: flex;
   justify-content: space-between;
-  font-size: 0.8rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
   color: var(--text-dim);
   margin-bottom: 6px;
   text-transform: uppercase;
 }
 
 .signal-title {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--text-primary);
-  line-height: 1.4;
+  line-height: 1.6;
+}
+
+.signal-impact {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  color: var(--accent-rust-text);
+  margin-top: 6px;
 }
 
 /* --- FOOTER --- */
 .brutalist-footer {
   margin-top: 40px;
   text-align: center;
-  font-size: 0.85rem;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
   color: var(--text-dim);
   border-top: 1px solid var(--panel-border);
   padding-top: 20px;
-  letter-spacing: 2px;
+  letter-spacing: 0.08em;
+}
+
+/* Respeito a preferência de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  .blink-dot {
+    animation: none;
+  }
 }

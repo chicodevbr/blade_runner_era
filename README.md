@@ -68,7 +68,7 @@ bladerun/
 - [x] **Fase 1**: Estrutura HTML/CSS básica com o relógio de contagem regressiva e layout cyberpunk responsivo.
 - [x] **Fase 2**: Adição de efeitos visuais (Scanlines, CRT overlay, identidade darkwave/brutalista).
 - [x] **Fase 3**: Criação do feed dinâmico de eventos ("Sinais dos Tempos") com pesos que aceleram a contagem (Time-Warp).
-- [ ] **Fase 4**: Hospedagem inicial no GitHub Pages.
+- [x] **Fase 4**: Hospedagem inicial no GitHub Pages e validação de acessibilidade e segurança (DOM sanitizado com `textContent`).
 - [ ] **Fase 5**: Automação para buscar notícias reais da RSS e transformá-las em boletins distópicos via Serverless Functions / LLM.
 
 ---

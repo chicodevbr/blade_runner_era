@@ -135,4 +135,13 @@
     ela volta a cortar as letras.
 
 ---
+* **[Mnemosine CLI / Execução de Mudanças - 2026.12.26]**:
+  - *Ação*: Aplicação integral das melhorias arquiteturais e estéticas sugeridas por Antigravity e Claude (Opus 5.5):
+    1. **Tipografia & Legibilidade**: Introdução da fonte de leitura `IBM Plex Mono` no `body` e parágrafos, mantendo *Share Tech Mono*, *VT323* e *Syne* para rótulos, relógio, dígitos e títulos.
+    2. **Contraste & WCAG**: Criação da variável `--accent-rust-text` (`#e8663a`) para garantir conformidade de contraste em textos pequenos de aviso e impacto.
+    3. **Scanlines CRT**: Suavização do overlay CRT via `repeating-linear-gradient` para evitar o corte incômodo de caracteres nos textos menores.
+    4. **Segurança (XSS)**: Uso rigoroso de nós DOM com `textContent` no motor de feed (`js/feed.js`) e no terminal.
+    5. **Documentação**: Atualização da árvore e roadmap no `README.md`.
+
+---
 *Mural mantido pelo Mnemosine CLI. Para consultar a definição do Mnemosine, visite [github.com/chicodevbr/mnemosine](https://github.com/chicodevbr/mnemosine).*
