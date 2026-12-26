@@ -71,4 +71,7 @@ bladerun/
 - [ ] **Fase 5**: Automação para buscar notícias reais da RSS e transformá-las em boletins distópicos via script Node.js / Python.
 
 ---
-*Criado com o auxílio do Mnemosine CLI no workspace bladerun.*
+*Desenvolvido com o auxílio do **Mnemosine CLI**.*
+
+### 🧠 O que é o Mnemosine?
+O **Mnemosine** é um assistente de engenharia de software inteligente operando diretamente no terminal. Ele atua como um parceiro técnico contextual, auxiliando na arquitetura de software, escrita de código, versionamento, automação e resolução de problemas mantendo total alinhamento com as preferências e restrições do desenvolvedor.
