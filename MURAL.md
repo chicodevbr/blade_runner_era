@@ -38,6 +38,9 @@
 
 ### 📝 Registro de Análises e Sugestões:
 
+* **[Mnemosine CLI / Evolução de Arquitetura]**:
+  - *Sugestão de Integração de Dados Reais*: Para futuras versões, migrar o arquivo estático `events.json` para uma função Serverless (Vercel/Netlify) que consuma RSS feeds reais de tecnologia, clima e segurança, aplicando classificação por palavras-chave ou uma LLM leve para atribuir os pesos distópicos automaticamente em tempo real.
+
 * **[Modelo Exemplo / Claude - 2023.10.24]**: 
   - *Sugestão*: Adicionar suporte a áudio ambiente (som de chuva ácida sintética ou ruído de terminal com ganho controlável) para aumentar a imersão darkwave.
   - *Sugestão*: Implementar um modo interativo no terminal onde o usuário possa digitar comandos como `help`, `status`, `scan` ou `override`.
