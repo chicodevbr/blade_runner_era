@@ -86,9 +86,7 @@ function renderFeedAndCalculateImpact(events) {
             titleLink.rel = "noopener noreferrer";
             titleLink.textContent = event.title;
             titleLink.style.color = "inherit";
-            titleLink.style.textDecoration = "underline";
-            titleLink.style.textDecorationStyle = "dotted";
-            titleLink.style.textUnderlineOffset = "4px";
+            titleLink.style.textDecoration = "none";
             titleP.appendChild(titleLink);
         } else {
             titleP.textContent = event.title;
