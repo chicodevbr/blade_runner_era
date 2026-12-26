@@ -39,17 +39,22 @@ def fetch_rss_feed(source):
             if channel is not None:
                 for elem in channel.findall("item")[:4]:
                     title = elem.find("title")
+                    link = elem.find("link")
                     if title is not None and title.text:
                         items.append({
                             "title": title.text.strip(),
+                            "link": link.text.strip() if link is not None and link.text else source["url"],
                             "source": source["name"]
                         })
             else:
                 for elem in root.findall("{http://www.w3.org/2005/Atom}entry")[:4]:
                     title = elem.find("{http://www.w3.org/2005/Atom}title")
+                    link = elem.find("{http://www.w3.org/2005/Atom}link")
+                    link_url = link.attrib.get("href") if link is not None else source["url"]
                     if title is not None and title.text:
                         items.append({
                             "title": title.text.strip(),
+                            "link": link_url if link_url else source["url"],
                             "source": source["name"]
                         })
     except Exception as e:
@@ -65,16 +70,17 @@ def synthesize_with_groq(raw_items):
     client = Groq(api_key=api_key)
     
     prompt = f"""
-Você é o motor de telemetria da Tyrell Corp / Department of Pré-Crime no Project Blade/Runner.
-Abaixo estão manchetes de notícias reais recentes:
+Você é o motor de telemetria da Tyrell Corp no Project Blade/Runner.
+Abaixo estão manchetes de notícias reais recentes (com seus links e fontes originais):
 {json.dumps(raw_items, ensure_ascii=False, indent=2)}
 
-Para cada manchete, reescreva-a transformando-a em um alerta de boletim distópico (misturando Blade Runner, Mad Max e Minority Report) em Português do Brasil.
-Retorne APENAS um array JSON válido contendo objetos com os seguintes campos:
+Regra absoluta: NÃO reescreva, exagere ou invente manchetes. O título exibido deve ser estritamente fiel ao original (permitida apenas tradução direta e sóbria para o português do Brasil se necessário, sem floreios distópicos artificiais).
+Para cada item, retorne APENAS um array JSON válido contendo objetos com os seguintes campos:
 - "id": número sequencial (1, 2, 3...)
 - "category": uma entre ["AI_SYNTH", "ECOLOGICAL", "SURVEILLANCE", "CORPORATE"]
-- "title": a manchete reescrita no tom distópico
+- "title": o título original da notícia traduzido com sobriedade
 - "source": o nome da fonte original
+- "link": o link original fornecido no item de entrada
 - "impactScore": número inteiro negativo (-14400, -10080, -7200 ou -5760)
 - "timeDeltaDesc": descrição do impacto (ex: "-10 dias na contagem (Aproximação da era Replicante)")
 """
@@ -99,7 +105,10 @@ Retorne APENAS um array JSON válido contendo objetos com os seguintes campos:
         print(f"[!] Erro ao invocar API Groq: {e}")
         return None
 
-def fallback_classify(title, source_name, idx):
+def fallback_classify(item, idx):
+    title = item["title"]
+    source_name = item["source"]
+    link_url = item.get("link", "#")
     lower = title.lower()
     if any(k in lower for k in ["ai", "robot", "model", "algorithm", "synthetic", "gpt", "agent"]):
         category = "AI_SYNTH"
@@ -123,6 +132,7 @@ def fallback_classify(title, source_name, idx):
         "category": category,
         "title": title,
         "source": source_name,
+        "link": link_url,
         "impactScore": impact_score,
         "timeDeltaDesc": desc
     }
@@ -144,7 +154,12 @@ def main():
     
     if not events:
         print("[*] Usando classificador fallback local...")
-        events = [fallback_classify(item["title"], item["source"], idx) for idx, item in enumerate(all_raw_news[:6], start=1)]
+        events = [fallback_classify(item, idx) for idx, item in enumerate(all_raw_news[:6], start=1)]
+    else:
+        # Garante que o link original seja preservado caso o modelo não retorne o campo
+        for idx, ev in enumerate(events):
+            if idx < len(all_raw_news) and "link" not in ev:
+                ev["link"] = all_raw_news[idx].get("link", "#")
 
     os.makedirs("data", exist_ok=True)
     output_path = "data/events.json"

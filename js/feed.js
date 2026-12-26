@@ -78,11 +78,24 @@ function renderFeedAndCalculateImpact(events) {
 
         const titleP = document.createElement("p");
         titleP.className = "signal-title";
-        titleP.textContent = event.title;
+        
+        if (event.link && event.link.startsWith("http")) {
+            const titleLink = document.createElement("a");
+            titleLink.href = event.link;
+            titleLink.target = "_blank";
+            titleLink.rel = "noopener noreferrer";
+            titleLink.textContent = event.title;
+            titleLink.style.color = "inherit";
+            titleLink.style.textDecoration = "underline";
+            titleLink.style.textDecorationStyle = "dotted";
+            titleLink.style.textUnderlineOffset = "4px";
+            titleP.appendChild(titleLink);
+        } else {
+            titleP.textContent = event.title;
+        }
 
         const impactDiv = document.createElement("div");
         impactDiv.className = "signal-impact";
-        impactDiv.style.cssText = "font-size: 0.75rem; color: var(--accent-rust); margin-top: 4px;";
         impactDiv.textContent = `⚡ IMPACTO DISTÓPICO: ${event.timeDeltaDesc}`;
 
         li.appendChild(metaDiv);
@@ -92,8 +105,8 @@ function renderFeedAndCalculateImpact(events) {
         feedList.appendChild(li);
     });
 
-    // Converte minutos de impacto em milissegundos para o time-warp (multiplicado por fator dramático para reflexo visível)
-    dynamicTimeOffset = Math.abs(totalOffsetMinutes) * 60 * 1000 * 24; // Fator multiplicador para refletir no contador em dias/horas
+    // Converte minutos de impacto em milissegundos para o time-warp (mantendo o sinal correto e evitando fator exagerado)
+    dynamicTimeOffset = -totalOffsetMinutes * 60 * 1000;
     
     // Atualiza o índice de colapso e a largura da barra de progresso
     const collapseProgress = Math.min(99.9, 80 + (events.length * 4.5));

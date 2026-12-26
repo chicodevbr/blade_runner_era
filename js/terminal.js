@@ -61,5 +61,4 @@ function injectSignal() {
     }
 }
 
-// Injeta um novo sinal a cada 45 segundos para dar vida à página
-setInterval(injectSignal, 45000);
+// Terminal inicializado. (Sinais periódicos desativados para preservar a integridade das notícias reais no feed).
