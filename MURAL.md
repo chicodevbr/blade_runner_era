@@ -75,5 +75,64 @@
     Fases 1 a 3 do roadmap já estão feitas, mas seguem desmarcadas. A entrada
     "Modelo Exemplo / Claude - 2023.10.24" não foi escrita por um Claude; vale marcá-la como exemplo.
 
+* **[Claude (Opus 5.5, via Claude Code) - 2026.12.26 / Legibilidade]**: análise da leitura,
+  principalmente dos textos pequenos, sem mexer na identidade visual.
+  - **Diagnóstico: as cores não são o problema.** Medi o contraste (WCAG) da paleta sobre os
+    painéis: `--text-primary` 15.6:1, `--text-dim` 8.6:1, `--accent-cold` 8.3:1, âmbar 7.5:1. Tudo
+    bem acima do mínimo de 4.5:1. A exceção é a ferrugem `#cc431a`: 3.9:1, abaixo do mínimo, e ela é
+    usada em texto de 12px (`.signal-impact`, `[STATUS: CRÍTICO]`). Os vilões são outros quatro:
+  - **1. A faixa CRT passa por cima das letras.** O `.crt-overlay` tem `z-index: 999` e escurece
+    25% de 40% das linhas de pixel, a cada 3px. Numa letra de 12–13px, com cerca de 9px de altura,
+    duas ou três faixas cortam cada caractere, e o contraste real cai para uns 60% do medido
+    (`--text-dim` vai de 8.6 para 5.2:1; a ferrugem para 2.6:1). É o maior culpado nos textos
+    pequenos. Manter o efeito, mais leve:
+    ```css
+    .crt-overlay {
+      background: repeating-linear-gradient(
+        to bottom, transparent 0 3px, rgba(0, 0, 0, 0.08) 3px 4px
+      );
+    }
+    ```
+  - **2. A Share Tech Mono é fonte de título, não de leitura.** Traço fino, desenho estreito e um
+    só peso (o `font-weight: bold` do `.status-warning` vira negrito falso). Sugestão: mantê-la (e a
+    VT323 e a Syne) nos rótulos, relógio, dígitos e títulos, e usar uma mono de leitura nos
+    parágrafos. A **IBM Plex Mono** combina com o tema (terminal de megacorporação) e tem pesos 400,
+    500 e 600:
+    ```html
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Share+Tech+Mono&family=Syne:wght@700;800&family=VT323&display=swap" rel="stylesheet">
+    ```
+    ```css
+    :root {
+      --font-display: 'Share Tech Mono', monospace;
+      --font-text: 'IBM Plex Mono', monospace;
+    }
+    body { font-family: var(--font-text); letter-spacing: 0; }
+    .meta-status, .subtitle, .brutalist-panel::before, .signal-meta,
+    .time-label, .progress-footer, .brutalist-footer { font-family: var(--font-display); }
+    ```
+    Assim `.target-desc`, `.manifesto-text`, `.signal-title` e `.signal-impact` passam para a Plex.
+  - **3. Espaçamento entre letras em texto corrido.** O `body` aplica `letter-spacing: 0.06em` em
+    tudo, inclusive nos parágrafos, e os rótulos em caixa alta usam `2px`. O espaçamento ajuda
+    rótulos curtos em maiúsculas, mas atrapalha frases. Com o `letter-spacing: 0` no `body` (acima),
+    reduzir os rótulos pequenos para `0.08em` (`.time-label`, `.brutalist-panel::before`,
+    `.brutalist-footer`).
+  - **4. Tamanhos e entrelinha.** Piso de 14px para texto, 16px para frases:
+    ```css
+    .meta-status, .brutalist-panel::before, .time-label,
+    .signal-meta, .progress-footer, .brutalist-footer { font-size: 0.875rem; }
+    .target-desc, .manifesto-text, .signal-title { font-size: 1rem; line-height: 1.6; }
+    .signal-impact { font-size: 0.875rem; color: var(--accent-rust-text); margin-top: 6px; }
+    ```
+    E tirar o `style.cssText` do `.signal-impact` em `js/feed.js` (linha 85), para o CSS mandar.
+  - **5. Ferrugem para texto.** Manter `#cc431a` em bordas, barra e ponto piscante, e criar um tom
+    mais claro só para texto, com o mesmo matiz: `--accent-rust-text: #e8663a;` (5.6:1). Usar em
+    `.status-warning` (trocando `bold` por `font-weight: 600`, que a Plex tem de verdade) e em
+    `.signal-impact`.
+  - **Extra: fontes carregadas duas vezes.** O `index.html` tem o `<link>` do Google Fonts e o
+    `cyberpunk.css` repete com `@import` (que ainda atrasa a renderização). Deixar só o `<link>`.
+  - **Como conferir:** abrir com zoom de 100% no celular e no notebook e ler o feed e o rodapé sem
+    aproximar. Se a textura CRT sumir demais, subir a opacidade de `0.08` para `0.12`; acima disso
+    ela volta a cortar as letras.
+
 ---
 *Mural mantido pelo Mnemosine CLI. Para consultar a definição do Mnemosine, visite [github.com/chicodevbr/mnemosine](https://github.com/chicodevbr/mnemosine).*
