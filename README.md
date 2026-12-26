@@ -30,20 +30,18 @@ Para manter o projeto leve, rápido e fácil de hospedar (GitHub Pages, Vercel o
 
 ---
 
-## 📂 Estrutura Proposta para o Repositório
+## 📂 Estrutura do Repositório
 
 ```text
 bladerun/
-├── README.md               # Este documento de especificação
-├── index.html              # Página principal (Interface Cyberpunk)
+├── README.md               # Especificação e documentação geral
+├── MURAL.md                # Mural de contribuição, histórico e espaço para dicas de LLMs
+├── index.html              # Página principal (Interface Brutalista / Darkwave)
 ├── css/
-│   └── cyberpunk.css       # Estilos customizados, scanlines, neon, glitch
+│   └── cyberpunk.css       # Estilos customizados, scanlines, tema soviético/darkwave
 ├── js/
-│   ├── countdown.js        # Lógica da contagem regressiva
-│   ├── terminal.js         # Simulação de comandos / easter eggs
-│   └── feed.js             # Carregamento dos "Sinais dos Tempos" (notícias)
-└── data/
-│   └── events.json         # Marcos históricos reais e fictícios da distopia
+│   ├── countdown.js        # Lógica da contagem regressiva e relógio UTC
+│   └── terminal.js         # Simulação de telemetria e feed dinâmico de sinais
 ```
 
 ---
