@@ -20,6 +20,9 @@
   notícia real sai, ou vira mensagem de sistema que não se parece com notícia.
 - **Sem notícia real disponível, o feed mostra o último lote real** (ou um aviso de "sem sinal"),
   nunca um texto preenchido pelo modelo.
+- **Esta regra passa por cima de sugestões anteriores do mural** que iam em outra direção:
+  `data/fixos.json` / `data/pinned_events.json` para alertas escritos à mão, sinais fictícios do
+  `terminal.js` como reserva do feed e "alerta distópico" no lugar da manchete.
 
 ---
 
