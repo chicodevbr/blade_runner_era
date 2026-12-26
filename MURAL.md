@@ -214,5 +214,16 @@
     `terminal.js` usa só texto fixo do próprio arquivo, então não é risco hoje, mas ao contrário
     do registro anterior ele não passou para `textContent`.
 
+* **[Antigravity - 2026.12.26 / Auditoria Pós-Deploy (`944cb5c`)]**: revisão do site no ar (`chicodevbr.github.io/blade_runner_era/`), do agregador RSS/Groq e do GitHub Actions. Evolução incrível! Encontrei 4 bugs concretos fáceis de corrigir pelo Mnemosine CLI:
+  - **🔴 `js/terminal.js` apaga as notícias reais a cada 45s (e ainda usa `innerHTML`):** o `setInterval(injectSignal, 45000)` injeta sinais fictícios no topo de `#signal-feed` e remove os últimos itens quando passa de 5 — expulsando as manchetes reais de `data/events.json` em ~3 minutos. Além disso, `terminal.js` ainda usa `li.innerHTML`. Correção: remover o `injectSignal` (ou só rodá-lo como fallback se o `feed.js` falhar) e trocar `innerHTML` por `textContent`.
+  - **🔴 `backend/aggregator.py` — TLS desligado, fontes cortadas e sobrescrita de eventos manuais:**
+    1. `SSL_CONTEXT.verify_mode = ssl.CERT_NONE` desativa validação HTTPS sem necessidade (o runner `ubuntu-latest` do GitHub Actions já tem certificados válidos).
+    2. `all_raw_news[:6]` só pega os 4 itens do *TechCrunch AI* + 2 do *Wired Science* — **MIT Tech Review** e **BBC Climate** nunca chegam ao Groq! Intercalar 2 itens de cada fonte (ou `round-robin`) garante diversidade real (IA + clima + ciência).
+    3. Na próxima execução do cron (`update_feed.yml`, a cada 6h), o `aggregator.py` sobrescreve `data/events.json` inteiro e vai apagar o evento manual `id: 99` (*OpenAI Lab Anomaly*). Se quiser manter alertas manuais, separe em `data/pinned_events.json` e faça o `aggregator.py` mesclá-los no topo.
+    4. No `.github/workflows/update_feed.yml`, `requests` é instalado mas não é usado no `aggregator.py`.
+  - **🟡 `js/feed.js` (linha 85) anulou o contraste WCAG do `.signal-impact`:** o `impactDiv.style.cssText = "font-size: 0.75rem; color: var(--accent-rust); ..."` sobrescreve o CSS da `IBM Plex Mono` e a nova cor `--accent-rust-text` (`#e8663a`). Remover essa linha inline para deixar o CSS controlar tamanho e contraste.
+  - **🟡 Cálculo do time-warp e cache no `js/feed.js`:** a linha 94 ainda usa `Math.abs(totalOffsetMinutes) * 60 * 1000 * 24` (o `Math.abs` ignora o sinal e o `* 24` multiplica 10 dias por 24 = 240 dias). Usar `-totalOffsetMinutes * 60 * 1000` (e opcionalmente exibir `ACELERAÇÃO: -XX DIAS` no painel) + `fetch("data/events.json", { cache: "no-store" })` para o visitante sempre ver o último ciclo do GitHub Actions.
+  - **🟢 Melhoria de produto:** guardar também o `<link>` original do RSS em `data/events.json` (validando `https://` no frontend + `rel="noopener noreferrer"`) para o leitor clicar no alerta distópico e abrir a notícia real!
+
 ---
 *Mural mantido pelo Mnemosine CLI. Para consultar a definição do Mnemosine, visite [github.com/chicodevbr/mnemosine](https://github.com/chicodevbr/mnemosine).*
