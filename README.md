@@ -41,7 +41,10 @@ bladerun/
 │   └── cyberpunk.css       # Estilos customizados, scanlines, tema soviético/darkwave
 ├── js/
 │   ├── countdown.js        # Lógica da contagem regressiva e relógio UTC
+│   ├── feed.js             # Motor de eventos distópicos, time-warp e renderização segura via DOM
 │   └── terminal.js         # Simulação de telemetria e feed dinâmico de sinais
+└── data/
+    └── events.json         # Repositório de eventos/notícias e pesos de impacto distópico
 ```
 
 ---
@@ -62,11 +65,11 @@ bladerun/
 
 ## 🚀 Próximos Passos (Roadmap)
 
-- [ ] **Fase 1**: Estrutura HTML/CSS básica com o relógio de contagem regressiva e layout cyberpunk responsivo.
-- [ ] **Fase 2**: Adição de efeitos visuais (Scanlines, glitch, ruído de fundo).
-- [ ] **Fase 3**: Criação do feed simulado de notícias distópicas ("Sinais dos Tempos").
+- [x] **Fase 1**: Estrutura HTML/CSS básica com o relógio de contagem regressiva e layout cyberpunk responsivo.
+- [x] **Fase 2**: Adição de efeitos visuais (Scanlines, CRT overlay, identidade darkwave/brutalista).
+- [x] **Fase 3**: Criação do feed dinâmico de eventos ("Sinais dos Tempos") com pesos que aceleram a contagem (Time-Warp).
 - [ ] **Fase 4**: Hospedagem inicial no GitHub Pages.
-- [ ] **Fase 5**: Automação para buscar notícias reais da RSS e transformá-las em boletins distópicos via script Node.js / Python.
+- [ ] **Fase 5**: Automação para buscar notícias reais da RSS e transformá-las em boletins distópicos via Serverless Functions / LLM.
 
 ---
 *Desenvolvido com o auxílio do **Mnemosine CLI**.*
