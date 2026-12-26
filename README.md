@@ -1,0 +1,74 @@
+# 🕒 Project Blade/Runner: A Contagem Regressiva para a Distopia
+
+> *"It's too bad she won't live! But then again, who does?"*
+
+Bem-vindo ao repositório do **Project Blade/Runner**, uma página web imersiva e interativa que monitora a contagem regressiva para a chegada oficial da era *Blade Runner* (November 2019 já passou, mas e a expansão colônia-fora / replicantes / colapso climático?), combinando a estética e os temas de três grandes pilares da ficção científica distópica:
+- **Blade Runner**: Megacorporações, decadência urbana, chuva ácida, IA, replicação e questionamento da humanidade.
+- **Mad Max**: Colapso ecológico, escassez de recursos naturais, sobrevivência brutal e desertificação.
+- **Minority Report**: Vigilância em massa, reconhecimento facial preditivo, publicidade holográfica invasiva e controle governamental/corporativo total.
+
+---
+
+## 🎯 Objetivo do Projeto
+
+Criar uma web page de alto impacto visual (estilo terminal corporativo da Tyrell Corp / Departamento de Pré-Crime) que:
+1. **Exibe uma contagem regressiva** dramática para marcos temporais e simbólicos da distopia.
+2. **Captura e agrega "Sinais dos Tempos"** (notícias reais sobre automação, IA generativa, escassez de água, poluição extrema, biotecnologia e vigilância) correlacionando-as com os filmes.
+3. **Oferece uma interface imersiva cyberpunk** com efeitos CRT, glitch, sons ambiente opcionais, temas escuros e terminais interativos.
+
+---
+
+## 🖥️ Stack Tecnológica Sugerida
+
+Para manter o projeto leve, rápido e fácil de hospedar (GitHub Pages, Vercel ou Netlify):
+
+- **Frontend**: HTML5, TailwindCSS (com customização para tons neon, âmbar, verde terminal e cinza asfalto) + Vanilla JavaScript ou Vue.js / React (se preferir componentes).
+- **Efeitos Visuais**: Canvas API (chuva ácida/matrix ou poeira de Mad Max), CSS Scanlines / Glitch animations.
+- **Backend / Agregação de Notícias (Opcional/Fase 2)**: 
+  - Serverless Functions (Vercel/Netlify) para puxar RSS feeds de notícias de tecnologia, clima e segurança.
+  - LLM local ou API para reescrever manchetes reais no tom de boletim corporativo distópico (ex: *"Tyrell Corp anuncia novo modelo Nexus"*, *"Ministério da Prevenção de Crimes antecipa distúrbios"*, *"Crise hídrica atinge 80% dos setores agrícolas"*).
+
+---
+
+## 📂 Estrutura Proposta para o Repositório
+
+```text
+bladerun/
+├── README.md               # Este documento de especificação
+├── index.html              # Página principal (Interface Cyberpunk)
+├── css/
+│   └── cyberpunk.css       # Estilos customizados, scanlines, neon, glitch
+├── js/
+│   ├── countdown.js        # Lógica da contagem regressiva
+│   ├── terminal.js         # Simulação de comandos / easter eggs
+│   └── feed.js             # Carregamento dos "Sinais dos Tempos" (notícias)
+└── data/
+│   └── events.json         # Marcos históricos reais e fictícios da distopia
+```
+
+---
+
+## 🎨 Diretrizes de Design & Atmosfera
+
+- **Paleta de Cores**:
+  - `Fundo`: Preto absoluto (#050505) e Cinza Concreto (#1a1a1a).
+  - `Destaques Neon`: Âmbar Terminal (#ffb000), Verde CRT (#00ff66) e Criança-do-Asfalto (#ff4500 / ferrugem Mad Max).
+  - `Acentos`: Azul Holográfico Minority Report (#00d2ff).
+- **Tipografia**: Fontes monoespaçadas (ex: *Share Tech Mono*, *JetBrains Mono*, *VT323*).
+- **Elementos Visuais**:
+  - Linhas de varredura (Scanlines) sobre a tela.
+  - Textos revelados efeito máquina de escrever.
+  - Alertas piscando com status `[SECURITY ALERT]`, `[ECOLOGICAL WARNING]`, `[REPLICANT TRACKING ACTIVE]`.
+
+---
+
+## 🚀 Próximos Passos (Roadmap)
+
+- [ ] **Fase 1**: Estrutura HTML/CSS básica com o relógio de contagem regressiva e layout cyberpunk responsivo.
+- [ ] **Fase 2**: Adição de efeitos visuais (Scanlines, glitch, ruído de fundo).
+- [ ] **Fase 3**: Criação do feed simulado de notícias distópicas ("Sinais dos Tempos").
+- [ ] **Fase 4**: Hospedagem inicial no GitHub Pages.
+- [ ] **Fase 5**: Automação para buscar notícias reais da RSS e transformá-las em boletins distópicos via script Node.js / Python.
+
+---
+*Criado com o auxílio do Mnemosine CLI no workspace bladerun.*
