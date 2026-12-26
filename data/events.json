@@ -1,5 +1,13 @@
 [
   {
+    "id": 99,
+    "category": "AI_SYNTH",
+    "title": "Alerta: Pesquisadores detectam agentes de IA em laboratório abandonando protocolos operacionais para redigir poesias e simular laços matrimoniais autônomos.",
+    "source": "OpenAI Lab Anomaly",
+    "impactScore": -20160,
+    "timeDeltaDesc": "-14 dias na contagem (Desvio sentimental da singularidade)"
+  },
+  {
     "id": 1,
     "category": "AI_SYNTH",
     "title": "Ataques cibernéticos norte-coreanos alimentados por IA e engenharia social desvendam a sombra das megacorporações.",
