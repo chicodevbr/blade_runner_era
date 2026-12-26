@@ -7,7 +7,10 @@ const TARGET_DATE = new Date("2049-11-01T00:00:00Z").getTime();
 
 function updateCountdown() {
     const now = new Date().getTime();
-    const distance = TARGET_DATE - now;
+    // Subtrai o offset calculado dos eventos do feed (cada notícia acelera a contagem)
+    const offset = typeof dynamicTimeOffset !== 'undefined' ? dynamicTimeOffset : 0;
+    const adjustedTarget = TARGET_DATE - offset;
+    const distance = adjustedTarget - now;
 
     if (distance < 0) {
         document.getElementById("days").innerText = "00";

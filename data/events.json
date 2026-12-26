@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "category": "ECOLOGICAL",
+        "title": "Crise hídrica e restrições severas de uso industrial em zonas agrícolas globais",
+        "source": "Global Climate Wire",
+        "impactScore": -120,
+        "timeDeltaDesc": "-2 horas na contagem (Aceleração do colapso Mad Max)"
+    },
+    {
+        "id": 2,
+        "category": "AI_SYNTH",
+        "title": "Adoção corporativa em massa de força de trabalho sintética e modelos generativos autônomos",
+        "source": "Tech Nexus Report",
+        "impactScore": -180,
+        "timeDeltaDesc": "-3 horas na contagem (Aproximação da era Replicante)"
+    },
+    {
+        "id": 3,
+        "category": "SURVEILLANCE",
+        "title": "Expansão de redes preditivas de segurança urbana com reconhecimento biométrico contínuo",
+        "source": "Urban Security Gazette",
+        "impactScore": -90,
+        "timeDeltaDesc": "-1.5 horas na contagem (Protocolo Minority Report ativo)"
+    },
+    {
+        "id": 4,
+        "category": "BREAKTHROUGH",
+        "title": "Descoberta de nova tecnologia de edição genética em tecidos orgânicos sintéticos",
+        "source": "Bio-Gen Innovations",
+        "impactScore": -150,
+        "timeDeltaDesc": "-2.5 horas na contagem (Expansão Tyrell/Wallace)"
+    }
+]
