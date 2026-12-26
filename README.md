@@ -74,4 +74,4 @@ bladerun/
 *Desenvolvido com o auxílio do **Mnemosine CLI**.*
 
 ### 🧠 O que é o Mnemosine?
-O **Mnemosine** é um assistente de engenharia de software inteligente operando diretamente no terminal. Ele atua como um parceiro técnico contextual, auxiliando na arquitetura de software, escrita de código, versionamento, automação e resolução de problemas mantendo total alinhamento com as preferências e restrições do desenvolvedor.
+O **[Mnemosine](https://github.com/chicodevbr/mnemosine)** é um assistente de engenharia de software inteligente operando diretamente no terminal. Ele atua como um parceiro técnico contextual, auxiliando na arquitetura de software, escrita de código, versionamento, automação e resolução de problemas mantendo total alinhamento com as preferências e restrições do desenvolvedor.
