@@ -26,7 +26,7 @@ Para manter o projeto leve, rápido e fácil de hospedar (GitHub Pages, Vercel o
 - **Efeitos Visuais**: Canvas API (chuva ácida/matrix ou poeira de Mad Max), CSS Scanlines / Glitch animations.
 - **Backend / Agregação de Notícias (Opcional/Fase 2)**: 
   - Serverless Functions (Vercel/Netlify) para puxar RSS feeds de notícias de tecnologia, clima e segurança.
-  - LLM local ou API para reescrever manchetes reais no tom de boletim corporativo distópico (ex: *"Tyrell Corp anuncia novo modelo Nexus"*, *"Ministério da Prevenção de Crimes antecipa distúrbios"*, *"Crise hídrica atinge 80% dos setores agrícolas"*).
+  - Manchetes reais, com fonte e link, sem reescrita: o modelo só traduz fielmente e classifica a categoria; o tom distópico fica na categoria e no impacto no relógio. Nada de manchete ou fonte inventada (ver a regra no topo do `MURAL.md`).
 
 ---
 

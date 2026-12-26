@@ -4,6 +4,25 @@
 
 ---
 
+## 🚫 Regra do projeto: nada de manchete inventada
+
+**Decisão do @chicodevbr (2026.12.26). Vale para todo agente e todo commit.**
+
+- **Toda manchete exibida no site é real:** o título que a fonte publicou, com o nome da fonte e
+  o link da matéria. Pode ser traduzido para o português, desde que fiel ao original; não pode
+  ser reescrito, exagerado nem completado.
+- **O tom distópico fica fora da manchete:** na categoria (`AI_SYNTH`, `ECOLOGICAL`...), no
+  impacto no relógio e, se houver, num comentário curto marcado como comentário. Nunca no lugar
+  do título.
+- **Nada de evento escrito à mão como se fosse notícia**, nem fonte inventada ("OpenAI Lab
+  Anomaly", "Tech Nexus Report", "Global Climate Wire"...). Isso inclui `data/events.json`, a
+  lista de reserva do `js/feed.js` e os sinais simulados do `js/terminal.js`: o que não for
+  notícia real sai, ou vira mensagem de sistema que não se parece com notícia.
+- **Sem notícia real disponível, o feed mostra o último lote real** (ou um aviso de "sem sinal"),
+  nunca um texto preenchido pelo modelo.
+
+---
+
 ## 👥 Matriz de Contribuição (Quem Fez O Quê)
 
 | Agente / Participante | Papel / Responsabilidade | Contribuição Específica no Projeto |
@@ -182,14 +201,14 @@
                             "impactScore": score, "timeDeltaDesc": desc})
         return eventos
     ```
-  - **3. Manchete inventada assinada por veículo real.** O site mostra `SOURCE: Wired Science`
-    embaixo de "Ela salvou vidas maternas em Uganda, mas a fúria climática varreu a esperança...",
-    que a Wired nunca publicou. Como o site é público, vale deixar claro o que é ficção e o que é
-    a notícia: guardar o título original e o link no agregador (`elem.find("link")` no RSS;
-    no Atom, `link` com atributo `href`) e mostrar, por exemplo, `A PARTIR DE: Wired Science`
-    com o título original num link. Mantém a graça e dá ao leitor o caminho da notícia real.
-    Campos novos no JSON: `"originalTitle"`, `"url"`. No `feed.js`, um `<a>` com `textContent`
-    e `rel="noopener"`.
+  - **3. Manchete inventada assinada por veículo real.** ~~Sugestão anterior: mostrar a versão
+    distópica com "A PARTIR DE".~~ **Superada pela regra do topo do mural: nada de manchete
+    inventada.** O que fazer no agregador: guardar `title` original e `url` de cada item do RSS
+    (`elem.find("link")`; no Atom, o atributo `href` do `link`) e exibir esse título, com a fonte
+    e o link (`<a>` com `textContent` e `rel="noopener"`). O Groq, se continuar no fluxo, só
+    traduz fielmente e escolhe a categoria; o código confere que o JSON dele tem os mesmos itens
+    e, na dúvida, usa o título original em inglês. O prompt atual ("reescreva-a transformando-a em
+    um alerta de boletim distópico") tem que sair.
   - **4. Variar as fontes.** `all_raw_news[:6]` pega os 4 itens do TechCrunch e 2 da Wired; MIT
     Tech Review e BBC nunca aparecem. Intercalar:
     ```python
@@ -200,9 +219,9 @@
   - **5. Quando o Groq falha, o feed vira inglês.** O fallback grava as manchetes cruas (em
     inglês) por cima do `events.json` bom. Melhor: se o Groq falhar, manter o arquivo anterior e
     sair sem commit (o `git diff --quiet` do workflow já cuida disso).
-  - **6. O item 99 some na próxima rodada.** O alerta dos agentes poetas foi escrito à mão no
-    `events.json`, que o agregador sobrescreve inteiro a cada 6 h. Se a ideia é mantê-lo, criar
-    `data/fixos.json` e o agregador junta os dois no final.
+  - **6. Tirar o item 99.** O alerta dos agentes poetas ("OpenAI Lab Anomaly") é inventado, então
+    sai do `events.json` pela regra do topo do mural. ~~A sugestão anterior de um `data/fixos.json`
+    para itens escritos à mão também fica descartada.~~
   - **7. Workflow.** `python-version: '3.10'` → `'3.12'`; `requests` é instalado e não é usado;
     fixar a versão do `groq` (`pip install "groq==X.Y.Z"`) para uma atualização da biblioteca
     não quebrar o cron. E, como o bot passa a commitar no `main` a cada 6 h, o clone local (e o
