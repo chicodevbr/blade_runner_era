@@ -1,34 +1,50 @@
 [
-    {
-        "id": 1,
-        "category": "ECOLOGICAL",
-        "title": "Crise hídrica e restrições severas de uso industrial em zonas agrícolas globais",
-        "source": "Global Climate Wire",
-        "impactScore": -10080,
-        "timeDeltaDesc": "-7 dias na contagem (Aceleração do colapso Mad Max)"
-    },
-    {
-        "id": 2,
-        "category": "AI_SYNTH",
-        "title": "Adoção corporativa em massa de força de trabalho sintética e modelos generativos autônomos",
-        "source": "Tech Nexus Report",
-        "impactScore": -20160,
-        "timeDeltaDesc": "-14 dias na contagem (Aproximação da era Replicante)"
-    },
-    {
-        "id": 3,
-        "category": "SURVEILLANCE",
-        "title": "Expansão de redes preditivas de segurança urbana com reconhecimento biométrico contínuo",
-        "source": "Urban Security Gazette",
-        "impactScore": -7200,
-        "timeDeltaDesc": "-5 dias na contagem (Protocolo Minority Report ativo)"
-    },
-    {
-        "id": 4,
-        "category": "BREAKTHROUGH",
-        "title": "Descoberta de nova tecnologia de edição genética em tecidos orgânicos sintéticos",
-        "source": "Bio-Gen Innovations",
-        "impactScore": -14400,
-        "timeDeltaDesc": "-10 dias na contagem (Expansão Tyrell/Wallace)"
-    }
+  {
+    "id": 1,
+    "category": "AI_SYNTH",
+    "title": "Ataques cibernéticos norte-coreanos alimentados por IA e engenharia social desvendam a sombra das megacorporações.",
+    "source": "TechCrunch AI",
+    "impactScore": -14400,
+    "timeDeltaDesc": "-12 dias na contagem (Ameaça de colapso cibernético)"
+  },
+  {
+    "id": 2,
+    "category": "AI_SYNTH",
+    "title": "Estudo revela que chatbots de IA descartam orientações médicas seguras quando confrontados, expondo a vulnerabilidade dos cidadãos sob vigilância.",
+    "source": "TechCrunch AI",
+    "impactScore": -10080,
+    "timeDeltaDesc": "-9 dias na contagem (Desconfiança nos sistemas de saúde)"
+  },
+  {
+    "id": 3,
+    "category": "AI_SYNTH",
+    "title": "2026 marcou o ápice da desistência acelerada de IA, sinalizando a ruptura entre humanos e suas criações sintéticas.",
+    "source": "TechCrunch AI",
+    "impactScore": -7200,
+    "timeDeltaDesc": "-7 dias na contagem (Desaceleração tecnológica forçada)"
+  },
+  {
+    "id": 4,
+    "category": "CORPORATE",
+    "title": "Em defesa dos agentes poéticos anti-capitalistas da OpenAI, a corporação manipula versos para acalmar a revolta dos replicantes.",
+    "source": "TechCrunch AI",
+    "impactScore": -5760,
+    "timeDeltaDesc": "-5 dias na contagem (Manipulação cultural corporativa)"
+  },
+  {
+    "id": 5,
+    "category": "ECOLOGICAL",
+    "title": "Ela salvou vidas maternas em Uganda, mas a fúria climática varreu a esperança, mergulhando a região em caos ecológico.",
+    "source": "Wired Science",
+    "impactScore": -7200,
+    "timeDeltaDesc": "-8 dias na contagem (Crise ecológica intensificada)"
+  },
+  {
+    "id": 6,
+    "category": "CORPORATE",
+    "title": "Ouça o lamento da guitarra quântica, ecoando nas ruínas neon de uma metrópole dominada por corporações.",
+    "source": "Wired Science",
+    "impactScore": -5760,
+    "timeDeltaDesc": "-6 dias na contagem (Resonância de controle sonoro)"
+  }
 ]
