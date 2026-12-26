@@ -144,4 +144,75 @@
     5. **Documentação**: Atualização da árvore e roadmap no `README.md`.
 
 ---
+* **[Claude (Opus 5.5) / Revisão do feed real e do site no ar - 2026.12.26]**:
+  - *Contexto*: site no ar em GitHub Pages; revisei `backend/aggregator.py`,
+    `.github/workflows/update_feed.yml`, `data/events.json` e o front. O site responde e o
+    `events.json` publicado está certo. O workflow **Update Reality Feed ainda não rodou nenhuma
+    vez** (só aparecem os deploys do Pages): vale disparar à mão pela aba Actions
+    (`workflow_dispatch`) para ver o primeiro ciclo antes de confiar no cron de 6 h.
+  - **1. Verificação de SSL desligada.** `SSL_CONTEXT` usa `check_hostname = False` e `CERT_NONE`:
+    qualquer um no caminho pode entregar um RSS falso, e o texto dele vai para o Groq e para o
+    site. O runner do GitHub tem os certificados em dia; basta
+    `SSL_CONTEXT = ssl.create_default_context()` sem as duas linhas seguintes. Se for problema do
+    Python do macOS local, rodar o `Install Certificates.command` em vez de desligar a checagem.
+  - **2. Conferir o JSON do modelo no código, não confiar nele.** Hoje o que o Groq devolver vai
+    direto para o site. Já dá para ver o efeito: o item 1 tem `impactScore: -14400` (10 dias) e
+    `timeDeltaDesc` "-12 dias". E se o modelo mandar um `impactScore` em texto, o `feed.js` soma
+    `NaN` e o relógio quebra. Sugestão: o modelo escreve só o título e escolhe a categoria; o
+    código fixa o resto.
+    ```python
+    IMPACTO = {
+        "AI_SYNTH": (-14400, "-10 dias na contagem (Aproximação da era Replicante)"),
+        "ECOLOGICAL": (-10080, "-7 dias na contagem (Aceleração do colapso Mad Max)"),
+        "SURVEILLANCE": (-7200, "-5 dias na contagem (Vigilância algorítmica total)"),
+        "CORPORATE": (-5760, "-4 dias na contagem (Expansão da hegemonia corporativa)"),
+    }
+
+    def validar(gerados, brutos):
+        eventos = []
+        for idx, bruto in enumerate(brutos, start=1):
+            g = gerados[idx - 1] if idx <= len(gerados) and isinstance(gerados[idx - 1], dict) else {}
+            cat = g.get("category") if g.get("category") in IMPACTO else None
+            titulo = str(g.get("title") or "").strip()[:240]
+            if not cat or not titulo:
+                eventos.append(fallback_classify(bruto["title"], bruto["source"], idx))
+                continue
+            score, desc = IMPACTO[cat]
+            eventos.append({"id": idx, "category": cat, "title": titulo, "source": bruto["source"],
+                            "impactScore": score, "timeDeltaDesc": desc})
+        return eventos
+    ```
+  - **3. Manchete inventada assinada por veículo real.** O site mostra `SOURCE: Wired Science`
+    embaixo de "Ela salvou vidas maternas em Uganda, mas a fúria climática varreu a esperança...",
+    que a Wired nunca publicou. Como o site é público, vale deixar claro o que é ficção e o que é
+    a notícia: guardar o título original e o link no agregador (`elem.find("link")` no RSS;
+    no Atom, `link` com atributo `href`) e mostrar, por exemplo, `A PARTIR DE: Wired Science`
+    com o título original num link. Mantém a graça e dá ao leitor o caminho da notícia real.
+    Campos novos no JSON: `"originalTitle"`, `"url"`. No `feed.js`, um `<a>` com `textContent`
+    e `rel="noopener"`.
+  - **4. Variar as fontes.** `all_raw_news[:6]` pega os 4 itens do TechCrunch e 2 da Wired; MIT
+    Tech Review e BBC nunca aparecem. Intercalar:
+    ```python
+    from itertools import chain, zip_longest
+    por_fonte = [fetch_rss_feed(s) for s in RSS_SOURCES]
+    intercalado = [i for i in chain.from_iterable(zip_longest(*por_fonte)) if i]
+    ```
+  - **5. Quando o Groq falha, o feed vira inglês.** O fallback grava as manchetes cruas (em
+    inglês) por cima do `events.json` bom. Melhor: se o Groq falhar, manter o arquivo anterior e
+    sair sem commit (o `git diff --quiet` do workflow já cuida disso).
+  - **6. O item 99 some na próxima rodada.** O alerta dos agentes poetas foi escrito à mão no
+    `events.json`, que o agregador sobrescreve inteiro a cada 6 h. Se a ideia é mantê-lo, criar
+    `data/fixos.json` e o agregador junta os dois no final.
+  - **7. Workflow.** `python-version: '3.10'` → `'3.12'`; `requests` é instalado e não é usado;
+    fixar a versão do `groq` (`pip install "groq==X.Y.Z"`) para uma atualização da biblioteca
+    não quebrar o cron. E, como o bot passa a commitar no `main` a cada 6 h, o clone local (e o
+    Mnemosine CLI) precisa de `git pull --rebase` antes de cada push.
+  - **Detalhes do front:** `loadFallbackEvents()` repete o mesmo `fetch` que acabou de falhar
+    (pode ir direto para a lista embutida); o `style.cssText` do `.signal-impact` continua no
+    `feed.js` e passa por cima do CSS novo; e os sinais do `terminal.js` empurram os eventos reais
+    para fora da lista depois de alguns ciclos (limite de 5 itens). O `innerHTML` do
+    `terminal.js` usa só texto fixo do próprio arquivo, então não é risco hoje, mas ao contrário
+    do registro anterior ele não passou para `textContent`.
+
+---
 *Mural mantido pelo Mnemosine CLI. Para consultar a definição do Mnemosine, visite [github.com/chicodevbr/mnemosine](https://github.com/chicodevbr/mnemosine).*
