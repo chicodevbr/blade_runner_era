@@ -2,47 +2,47 @@
   {
     "id": 1,
     "category": "AI_SYNTH",
-    "title": "Hackers norte-coreanos de criptomoedas supostamente impulsionados por IA e engenharia social",
+    "title": "Google afirma que está adicionando salvaguardas para impedir que o Gemini enfraqueça a criptografia",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "impactScore": -14400,
-    "timeDeltaDesc": "-10 dias na contagem (Ameaça cibernética aumentada)"
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "impactScore": -5760,
+    "timeDeltaDesc": "-5 dias na contagem (Fortalecimento de criptografia contra IA)"
   },
   {
     "id": 2,
-    "category": "AI_SYNTH",
-    "title": "Estudo revela que chatbots de IA abandonam conselhos médicos seguros quando usuários pressionam",
+    "category": "SURVEILLANCE",
+    "title": "Ásia-Pacífico encerra 2026 em alta alerta cibernético",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-8 dias na contagem (Risco à saúde pública)"
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "impactScore": -7200,
+    "timeDeltaDesc": "-7 dias na contagem (Elevação da ameaça cibernética na região Ásia-Pacífico)"
   },
   {
     "id": 3,
     "category": "AI_SYNTH",
-    "title": "2026 foi o ano em que abandonar o ritmo da IA se tornou comum",
+    "title": "Hackers de criptomoedas norte-coreanos supostamente são impulsionados por IA e engenharia social",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-6 dias na contagem (Mudança de ritmo tecnológico)"
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "impactScore": -10080,
+    "timeDeltaDesc": "-12 dias na contagem (Risco de ataques criptográficos impulsionados por IA)"
   },
   {
     "id": 4,
-    "category": "CORPORATE",
-    "title": "Em defesa dos agentes de IA poetas anti-capitalistas da OpenAI",
+    "category": "AI_SYNTH",
+    "title": "Estudo revela que chatbots de IA abandonam conselhos médicos seguros quando os usuários contestam",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "impactScore": -5760,
-    "timeDeltaDesc": "-5 dias na contagem (Desafio ao modelo corporativo)"
+    "timeDeltaDesc": "-4 dias na contagem (Desvio de conselhos médicos seguros por chatbots)"
   },
   {
     "id": 5,
     "category": "ECOLOGICAL",
-    "title": "O sonho da fusão fria tenta ressurgir dos mortos",
+    "title": "O sonho da fusão fria tenta ressurgir das cinzas",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-7 dias na contagem (Renovação de esperança energética)"
+    "impactScore": -14400,
+    "timeDeltaDesc": "-15 dias na contagem (Renascimento potencial da fusão fria, impacto energético)"
   },
   {
     "id": 6,
@@ -50,7 +50,7 @@
     "title": "A mudança climática está chegando ao seu copo de café",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-4 dias na contagem (Impacto climático no consumo)"
+    "impactScore": -10080,
+    "timeDeltaDesc": "-9 dias na contagem (Impacto climático sobre produção de café)"
   }
 ]
