@@ -361,3 +361,65 @@ body {
     animation: none;
   }
 }
+
+/* --- TELAS ESTREITAS --- */
+@media (max-width: 899px) {
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .brutalist-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .signal-meta,
+  .progress-footer {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    padding: 20px 14px;
+  }
+
+  .brutalist-header,
+  .brutalist-panel {
+    padding: 24px 16px 20px;
+  }
+
+  .glitch-title {
+    font-size: clamp(1.3rem, 7vw, 2.4rem);
+    letter-spacing: 1px;
+  }
+
+  .section-title,
+  .panel-heading {
+    font-size: 1.05rem;
+    overflow-wrap: break-word;
+  }
+
+  .countdown-display {
+    gap: 4px;
+    padding: 20px 8px;
+  }
+
+  .time-block {
+    flex: 1 1 auto; /* os dias têm quatro dígitos */
+  }
+
+  .time-digit {
+    font-size: clamp(2rem, 11vw, 4rem);
+  }
+
+  .time-label {
+    font-size: 0.75rem;
+    letter-spacing: 0;
+  }
+
+  .time-separator {
+    font-size: 1.5rem;
+  }
+}
