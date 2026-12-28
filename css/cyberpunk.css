@@ -295,6 +295,10 @@ body {
   font-style: normal;
 }
 
+.manifesto-text a {
+  color: var(--accent-amber);
+}
+
 .signal-list {
   list-style: none;
   max-height: 380px;
