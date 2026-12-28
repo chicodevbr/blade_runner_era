@@ -2,11 +2,11 @@
   {
     "id": 1,
     "category": "SURVEILLANCE",
-    "title": "Trump avisa aos republicanos que o projeto de lei de exportação de chips tornaria um ataque a Taiwan ‘inevitável’",
+    "title": "Trump alerta republicanos de que projeto de lei de exportação de chips tornaria ataque a Taiwan ‘inevitável’",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-12 dias na contagem (Aumento da tensão geopolítica)"
+    "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 2,
@@ -14,8 +14,8 @@
     "title": "Google afirma que está adicionando salvaguardas para impedir que o Gemini enfraqueça a criptografia",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-8 dias na contagem (Fortalecimento das medidas de segurança em IA)"
+    "impactScore": -10080,
+    "timeDeltaDesc": "-8 dias na contagem (Fortalecimento da segurança digital)"
   },
   {
     "id": 3,
@@ -23,34 +23,34 @@
     "title": "Ásia-Pacífico encerra 2026 em alta alerta cibernético",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-10 dias na contagem (Alerta cibernético elevado na região Ásia-Pacífico)"
+    "impactScore": -7200,
+    "timeDeltaDesc": "-6 dias na contagem (Escalada de ameaças cibernéticas)"
   },
   {
     "id": 4,
     "category": "AI_SYNTH",
-    "title": "Hackers norte-coreanos de criptomoedas supostamente impulsionados por IA e engenharia social",
+    "title": "Hackers de criptomoedas norte-coreanos supostamente são alimentados por IA e engenharia social",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "impactScore": -14400,
-    "timeDeltaDesc": "-14 dias na contagem (Crescimento de ameaças cibernéticas alimentadas por IA)"
+    "impactScore": -5760,
+    "timeDeltaDesc": "-4 dias na contagem (Risco de exploração automatizada)"
   },
   {
     "id": 5,
     "category": "ECOLOGICAL",
-    "title": "O sonho da fusão fria tenta ressurgir das cinzas",
+    "title": "Novo herói da remoção de carbono? Grandes petrolíferas",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-6 dias na contagem (Renovação de esperanças energéticas)"
+    "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+    "impactScore": -14400,
+    "timeDeltaDesc": "-12 dias na contagem (Virada ambiental corporativa)"
   },
   {
     "id": 6,
     "category": "ECOLOGICAL",
-    "title": "A mudança climática está chegando ao seu copo de café",
+    "title": "O sonho da fusão fria tenta ressurgir dos mortos",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-9 dias na contagem (Impacto climático nos hábitos de consumo)"
+    "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+    "impactScore": -10080,
+    "timeDeltaDesc": "-9 dias na contagem (Renascimento da energia limpa)"
   }
 ]
