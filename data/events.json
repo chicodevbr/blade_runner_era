@@ -2,47 +2,47 @@
   {
     "id": 1,
     "category": "AI_SYNTH",
-    "title": "O presente da IA para trabalhadores em 2027 pode ser mais vulnerabilidades de segurança para corrigir",
+    "title": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos que seus carros",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "impactScore": -14400,
     "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 2,
-    "category": "AI_SYNTH",
-    "title": "Um jogo de adivinhação de palavras pode manter a IA sob controle?",
+    "category": "CORPORATE",
+    "title": "As maiores apostas da Nvidia em startups desde 2023, de laboratórios de IA a robôs",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-12 dias na contagem (Aumento da vigilância algorítmica)"
+    "timeDeltaDesc": "-8 dias na contagem (Expansão de conglomerados de IA)"
   },
   {
     "id": 3,
     "category": "AI_SYNTH",
-    "title": "Quando a OpenAI entrega seu roteiro: 5 lições para fundadores de IA em 2027",
+    "title": "IA ficará mais barata de usar e mais cara de construir em 2027",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-8 dias na contagem (Impacto nas estratégias de fundadores)"
+    "timeDeltaDesc": "-6 dias na contagem (Pressão econômica sobre desenvolvedores)"
   },
   {
     "id": 4,
     "category": "SURVEILLANCE",
-    "title": "Trump alerta republicanos de que projeto de lei de exportação de chips tornaria ataque a Taiwan ‘inevitável’",
+    "title": "O presente da IA para os trabalhadores em 2027 pode ser mais vulnerabilidades de segurança para corrigir",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "impactScore": -5760,
-    "timeDeltaDesc": "-15 dias na contagem (Tensão geopolítica crescente)"
+    "timeDeltaDesc": "-5 dias na contagem (Aumento de riscos cibernéticos)"
   },
   {
     "id": 5,
-    "category": "AI_SYNTH",
+    "category": "SURVEILLANCE",
     "title": "Prepare-se para IA no seu cérebro",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-9 dias na contagem (Integração neurotecnológica acelerada)"
+    "timeDeltaDesc": "-9 dias na contagem (Integração neurotecnológica emergente)"
   },
   {
     "id": 6,
@@ -51,6 +51,6 @@
     "source": "Wired Science",
     "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-11 dias na contagem (Reviravolta nas estratégias climáticas)"
+    "timeDeltaDesc": "-7 dias na contagem (Reviravolta ambiental corporativa)"
   }
 ]
