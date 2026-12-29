@@ -2,11 +2,11 @@
   {
     "id": 1,
     "category": "AI_SYNTH",
-    "title": "O presente da IA para os trabalhadores em 2027 pode ser mais vulnerabilidades de segurança para corrigir",
+    "title": "O presente da IA para trabalhadores em 2027 pode ser mais vulnerabilidades de segurança para corrigir",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-10 dias na contagem (Aumento de vulnerabilidades de segurança)"
+    "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-7 dias na contagem (Teste de controle de IA)"
+    "timeDeltaDesc": "-12 dias na contagem (Aumento da vigilância algorítmica)"
   },
   {
     "id": 3,
@@ -24,33 +24,33 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-5 dias na contagem (Direcionamento de fundadores de IA)"
+    "timeDeltaDesc": "-8 dias na contagem (Impacto nas estratégias de fundadores)"
   },
   {
     "id": 4,
-    "category": "CORPORATE",
-    "title": "Trump alerta republicanos que projeto de lei de exportação de chips tornaria ataque a Taiwan ‘inevitável’",
+    "category": "SURVEILLANCE",
+    "title": "Trump alerta republicanos de que projeto de lei de exportação de chips tornaria ataque a Taiwan ‘inevitável’",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "impactScore": -5760,
-    "timeDeltaDesc": "-3 dias na contagem (Risco geopolítico de Taiwan)"
+    "timeDeltaDesc": "-15 dias na contagem (Tensão geopolítica crescente)"
   },
   {
     "id": 5,
-    "category": "ECOLOGICAL",
-    "title": "Novo herói da remoção de carbono? Grandes petrolíferas",
+    "category": "AI_SYNTH",
+    "title": "Prepare-se para IA no seu cérebro",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-12 dias na contagem (Impacto ambiental de petróleo)"
+    "timeDeltaDesc": "-9 dias na contagem (Integração neurotecnológica acelerada)"
   },
   {
     "id": 6,
     "category": "ECOLOGICAL",
-    "title": "O sonho da fusão fria tenta ressurgir dos mortos",
+    "title": "Novo herói da remoção de carbono? Grandes petrolíferas",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+    "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-8 dias na contagem (Renovação de energia de fusão fria)"
+    "timeDeltaDesc": "-11 dias na contagem (Reviravolta nas estratégias climáticas)"
   }
 ]
