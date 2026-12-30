@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "category": "CORPORATE",
-    "title": "Meta tem vendido uma história otimista sobre IA, mas, em privado, seu chefe de IA pintou um quadro diferente",
+    "category": "AI_SYNTH",
+    "title": "Meta tem vendido uma história otimista sobre IA, mas em privado, seu chefe de IA pintou um quadro diferente",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "impactScore": -14400,
@@ -11,20 +11,20 @@
   {
     "id": 2,
     "category": "AI_SYNTH",
-    "title": "Investigamos, insistimos, publicamos: nossos scoops favoritos de 2026",
+    "title": "Nós cavamos, incomodamos, publicamos: nossos scoops favoritos de 2026",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-9 dias na contagem (Aumento da vigilância informacional)"
+    "impactScore": -7200,
+    "timeDeltaDesc": "-8 dias na contagem (Acúmulo de conhecimento AI)"
   },
   {
     "id": 3,
     "category": "AI_SYNTH",
-    "title": "CEO da XPeng diz que robôs humanoides podem ser mais lucrativos que seus carros",
+    "title": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos que seus carros",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-6 dias na contagem (Deslocamento da indústria automotiva)"
+    "impactScore": -10080,
+    "timeDeltaDesc": "-10 dias na contagem (Expansão da automação física)"
   },
   {
     "id": 4,
@@ -33,24 +33,24 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-6 dias na contagem (Expansão do ecossistema de IA)"
+    "timeDeltaDesc": "-9 dias na contagem (Consolidação de ecossistema AI)"
   },
   {
     "id": 5,
-    "category": "AI_SYNTH",
-    "title": "Prepare-se para IA no seu cérebro",
+    "category": "SURVEILLANCE",
+    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram ‘bem decepcionantes’",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
     "impactScore": -5760,
-    "timeDeltaDesc": "-4 dias na contagem (Integração neurotecnológica)"
+    "timeDeltaDesc": "-6 dias na contagem (Transparência limitada)"
   },
   {
     "id": 6,
     "category": "ECOLOGICAL",
-    "title": "Novo herói da remoção de carbono? Grandes petrolíferas",
+    "title": "Um programa da NASA de mudanças climáticas prospera sob Trump. Também ajudará na espionagem",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-4 dias na contagem (Impacto ambiental corporativo)"
+    "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+    "impactScore": -10080,
+    "timeDeltaDesc": "-11 dias na contagem (Interseção clima‑segurança)"
   }
 ]
