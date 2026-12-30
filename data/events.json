@@ -2,55 +2,55 @@
   {
     "id": 1,
     "category": "AI_SYNTH",
-    "title": "Meta tem vendido uma história otimista sobre IA, mas em privado, seu chefe de IA pintou um quadro diferente",
+    "title": "Como remover os pop-ups de IA no seu Google Docs",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-12 dias na contagem (Aproximação da era Replicante)"
+    "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 2,
-    "category": "AI_SYNTH",
-    "title": "Nós cavamos, incomodamos, publicamos: nossos scoops favoritos de 2026",
+    "category": "CORPORATE",
+    "title": "Meta tem vendido uma história otimista sobre IA, mas em privado seu chefe de IA pintou um quadro diferente",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-8 dias na contagem (Acúmulo de conhecimento AI)"
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "impactScore": -10080,
+    "timeDeltaDesc": "-8 dias na contagem (Desconfiança institucional)"
   },
   {
     "id": 3,
-    "category": "AI_SYNTH",
-    "title": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos que seus carros",
+    "category": "CORPORATE",
+    "title": "Investigamos, insistimos, publicamos: nossos scoops favoritos de 2026",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-10 dias na contagem (Expansão da automação física)"
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "impactScore": -7200,
+    "timeDeltaDesc": "-6 dias na contagem (Acúmulo de conhecimento)"
   },
   {
     "id": 4,
     "category": "AI_SYNTH",
-    "title": "As maiores apostas da Nvidia em startups desde 2023, de laboratórios de IA a robôs",
+    "title": "CEO da XPeng diz que robôs humanoides podem ser mais lucrativos que seus carros",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-9 dias na contagem (Consolidação de ecossistema AI)"
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "impactScore": -5760,
+    "timeDeltaDesc": "-5 dias na contagem (Reconfiguração de valor industrial)"
   },
   {
     "id": 5,
     "category": "SURVEILLANCE",
-    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram ‘bem decepcionantes’",
+    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram ‘bem ruins’",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-6 dias na contagem (Transparência limitada)"
+    "impactScore": -14400,
+    "timeDeltaDesc": "-10 dias na contagem (Aumento da curiosidade pública)"
   },
   {
     "id": 6,
     "category": "ECOLOGICAL",
-    "title": "Um programa da NASA de mudanças climáticas prospera sob Trump. Também ajudará na espionagem",
+    "title": "Programa da NASA sobre mudança climática prospera sob Trump. Também ajudará na espionagem",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-11 dias na contagem (Interseção clima‑segurança)"
+    "timeDeltaDesc": "-8 dias na contagem (Convergência ambiental e de vigilância)"
   }
 ]
