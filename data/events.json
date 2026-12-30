@@ -1,48 +1,48 @@
 [
   {
     "id": 1,
-    "category": "AI_SYNTH",
-    "title": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos que seus carros",
+    "category": "CORPORATE",
+    "title": "Meta tem vendido uma história otimista sobre IA, mas, em privado, seu chefe de IA pintou um quadro diferente",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
+    "timeDeltaDesc": "-12 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 2,
-    "category": "CORPORATE",
-    "title": "As maiores apostas da Nvidia em startups desde 2023, de laboratórios de IA a robôs",
+    "category": "AI_SYNTH",
+    "title": "Investigamos, insistimos, publicamos: nossos scoops favoritos de 2026",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-8 dias na contagem (Expansão de conglomerados de IA)"
+    "timeDeltaDesc": "-9 dias na contagem (Aumento da vigilância informacional)"
   },
   {
     "id": 3,
     "category": "AI_SYNTH",
-    "title": "IA ficará mais barata de usar e mais cara de construir em 2027",
+    "title": "CEO da XPeng diz que robôs humanoides podem ser mais lucrativos que seus carros",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-6 dias na contagem (Pressão econômica sobre desenvolvedores)"
+    "timeDeltaDesc": "-6 dias na contagem (Deslocamento da indústria automotiva)"
   },
   {
     "id": 4,
-    "category": "SURVEILLANCE",
-    "title": "O presente da IA para os trabalhadores em 2027 pode ser mais vulnerabilidades de segurança para corrigir",
+    "category": "AI_SYNTH",
+    "title": "As maiores apostas da Nvidia em startups desde 2023, de laboratórios de IA a robôs",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-5 dias na contagem (Aumento de riscos cibernéticos)"
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "impactScore": -7200,
+    "timeDeltaDesc": "-6 dias na contagem (Expansão do ecossistema de IA)"
   },
   {
     "id": 5,
-    "category": "SURVEILLANCE",
+    "category": "AI_SYNTH",
     "title": "Prepare-se para IA no seu cérebro",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-    "impactScore": -14400,
-    "timeDeltaDesc": "-9 dias na contagem (Integração neurotecnológica emergente)"
+    "impactScore": -5760,
+    "timeDeltaDesc": "-4 dias na contagem (Integração neurotecnológica)"
   },
   {
     "id": 6,
@@ -50,7 +50,7 @@
     "title": "Novo herói da remoção de carbono? Grandes petrolíferas",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-7 dias na contagem (Reviravolta ambiental corporativa)"
+    "impactScore": -5760,
+    "timeDeltaDesc": "-4 dias na contagem (Impacto ambiental corporativo)"
   }
 ]
