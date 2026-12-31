@@ -2,20 +2,20 @@
   {
     "id": 1,
     "category": "AI_SYNTH",
-    "title": "Como fazer os pop-ups de IA no Google Docs desaparecerem",
+    "title": "Como remover os pop-ups de IA no Google Docs",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-12 dias na contagem (Aproximação da era Replicante)"
+    "timeDeltaDesc": "-10 dias na contagem (Impacto tecnológico imediato)"
   },
   {
     "id": 2,
     "category": "CORPORATE",
-    "title": "Meta tem vendido uma história otimista sobre IA, mas em privado, seu chefe de IA pintou um quadro diferente",
+    "title": "Meta vendeu uma história otimista sobre IA, mas seu diretor de IA pintou outro quadro em privado",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-9 dias na contagem (Conspiração corporativa emergente)"
+    "timeDeltaDesc": "-12 dias na contagem (Desconfiança corporativa)"
   },
   {
     "id": 3,
@@ -24,33 +24,33 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-6 dias na contagem (Vigilância da mídia)"
+    "timeDeltaDesc": "-14 dias na contagem (Revisão de tendências)"
   },
   {
     "id": 4,
     "category": "AI_SYNTH",
-    "title": "CEO da XPeng diz que robôs humanoides podem se tornar mais lucrativos que seus carros",
+    "title": "CEO da XPeng diz que robôs humanoides podem ser mais lucrativos que seus carros",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-12 dias na contagem (Revolução robótica iminente)"
+    "timeDeltaDesc": "-9 dias na contagem (Mudança de paradigma industrial)"
   },
   {
     "id": 5,
     "category": "SURVEILLANCE",
-    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram 'bem decepcionantes'",
+    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os escreventes médicos de IA",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-4 dias na contagem (Desilusão extraterrestre)"
+    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "impactScore": -10080,
+    "timeDeltaDesc": "-11 dias na contagem (Implicações de privacidade em saúde)"
   },
   {
     "id": 6,
-    "category": "ECOLOGICAL",
-    "title": "Um programa da NASA de mudanças climáticas prospera sob Trump. Também ajudará na espionagem",
+    "category": "SURVEILLANCE",
+    "title": "Trump prometeu divulgar os arquivos alienígenas. O resultado foi ‘bem ruim’",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-9 dias na contagem (Clima e espionagem em foco)"
+    "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+    "impactScore": -7200,
+    "timeDeltaDesc": "-13 dias na contagem (Desinformação governamental)"
   }
 ]
