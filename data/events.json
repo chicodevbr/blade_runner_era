@@ -2,55 +2,55 @@
   {
     "id": 1,
     "category": "AI_SYNTH",
-    "title": "IA está desenvolvendo matemática que até especialistas consideram estranha",
+    "title": "IA está criando matemática que até especialistas acham estranha",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-1 dia na contagem (Aproximação da era Replicante)"
+    "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 2,
     "category": "AI_SYNTH",
-    "title": "O cemitério de IA: lista contínua de projetos e startups que não prosperaram",
+    "title": "O cemitério da IA: lista contínua de projetos e startups que não prosperaram",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "impactScore": -14400,
-    "timeDeltaDesc": "-1 dia na contagem (Aproximação da era Replicante)"
+    "impactScore": -10080,
+    "timeDeltaDesc": "-9 dias na contagem (Desconstruindo ilusões de IA)"
   },
   {
     "id": 3,
-    "category": "AI_SYNTH",
-    "title": "Como remover os pop-ups de IA no Google Docs",
+    "category": "CORPORATE",
+    "title": "Como remover os pop-ups de IA nos seus Google Docs",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-    "impactScore": -10080,
-    "timeDeltaDesc": "-2 dias na contagem (Aproximação da era Replicante)"
+    "impactScore": -7200,
+    "timeDeltaDesc": "-8 dias na contagem (Ajustes de interface corporativa)"
   },
   {
     "id": 4,
-    "category": "AI_SYNTH",
-    "title": "Meta tem divulgado uma visão otimista sobre IA, mas, em privado, seu diretor de IA descreveu outra realidade",
+    "category": "CORPORATE",
+    "title": "Meta tem divulgado uma visão otimista sobre IA, mas, em privado, seu chefe de IA descreveu outro cenário",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-3 dias na contagem (Aproximação da era Replicante)"
+    "impactScore": -5760,
+    "timeDeltaDesc": "-7 dias na contagem (Revelações internas de corporação)"
   },
   {
     "id": 5,
     "category": "AI_SYNTH",
-    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os escrivões médicos de IA",
+    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os escreventes médicos de IA",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-    "impactScore": -7200,
-    "timeDeltaDesc": "-3 dias na contagem (Aproximação da era Replicante)"
+    "impactScore": -14400,
+    "timeDeltaDesc": "-6 dias na contagem (Conscientização sobre IA médica)"
   },
   {
     "id": 6,
     "category": "SURVEILLANCE",
-    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram ‘bem ruins’",
+    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram 'bem decepcionantes'",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-    "impactScore": -5760,
-    "timeDeltaDesc": "-4 dias na contagem (Aproximação da era Replicante)"
+    "impactScore": -10080,
+    "timeDeltaDesc": "-5 dias na contagem (Desilusão pública sobre segredos extraterrestres)"
   }
 ]
