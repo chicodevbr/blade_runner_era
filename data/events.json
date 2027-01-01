@@ -1,56 +1,56 @@
 [
   {
     "id": 1,
-    "category": "AI_SYNTH",
-    "title": "IA está criando matemática que até especialistas acham estranha",
+    "category": "CORPORATE",
+    "title": "Como retomar o controle do seu feed se você continuar usando redes sociais",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-10 dias na contagem (Aproximação da era Replicante)"
+    "timeDeltaDesc": "-12 dias na contagem (Controle corporativo crescente)"
   },
   {
     "id": 2,
     "category": "AI_SYNTH",
-    "title": "O cemitério da IA: lista contínua de projetos e startups que não prosperaram",
+    "title": "IA está criando matemática que até especialistas acham estranha",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-9 dias na contagem (Desconstruindo ilusões de IA)"
+    "timeDeltaDesc": "-9 dias na contagem (Desconhecimento matemático da IA)"
   },
   {
     "id": 3,
-    "category": "CORPORATE",
-    "title": "Como remover os pop-ups de IA nos seus Google Docs",
+    "category": "AI_SYNTH",
+    "title": "O cemitério da IA: uma lista em andamento de projetos e startups que não prosperaram",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-8 dias na contagem (Ajustes de interface corporativa)"
+    "timeDeltaDesc": "-6 dias na contagem (Falhas de projetos de IA)"
   },
   {
     "id": 4,
-    "category": "CORPORATE",
-    "title": "Meta tem divulgado uma visão otimista sobre IA, mas, em privado, seu chefe de IA descreveu outro cenário",
+    "category": "AI_SYNTH",
+    "title": "Como eliminar os pop-ups de IA no Google Docs",
     "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "impactScore": -5760,
-    "timeDeltaDesc": "-7 dias na contagem (Revelações internas de corporação)"
+    "timeDeltaDesc": "-4 dias na contagem (Irritação de pop-ups de IA)"
   },
   {
     "id": 5,
     "category": "AI_SYNTH",
-    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os escreventes médicos de IA",
+    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os assistentes médicos de IA",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-6 dias na contagem (Conscientização sobre IA médica)"
+    "timeDeltaDesc": "-12 dias na contagem (Impacto na saúde)"
   },
   {
     "id": 6,
     "category": "SURVEILLANCE",
-    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram 'bem decepcionantes'",
+    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram ‘bem ruins’",
     "source": "Wired Science",
     "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-5 dias na contagem (Desilusão pública sobre segredos extraterrestres)"
+    "timeDeltaDesc": "-9 dias na contagem (Desinformação governamental)"
   }
 ]
