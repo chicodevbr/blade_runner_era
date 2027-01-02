@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "category": "SURVEILLANCE",
+    "category": "CORPORATE",
     "title": "Como retomar o controle do seu feed se você continuar usando as redes sociais",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -11,46 +11,46 @@
   {
     "id": 2,
     "category": "AI_SYNTH",
-    "title": "IA está criando matemática que até especialistas acham estranha",
+    "title": "IA está desenvolvendo matemática que até especialistas consideram estranha",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-9 dias na contagem (Desvio de lógica algorítmica)"
+    "timeDeltaDesc": "-9 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 3,
     "category": "AI_SYNTH",
-    "title": "O cemitério da IA: uma lista contínua de projetos e startups que não tiveram sucesso",
+    "title": "O cemitério da IA: lista contínua de projetos e startups que não prosperaram",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "impactScore": -7200,
-    "timeDeltaDesc": "-8 dias na contagem (Erosão de expectativas)"
+    "timeDeltaDesc": "-8 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 4,
-    "category": "AI_SYNTH",
-    "title": "Como fazer os pop-ups de IA no Google Docs desaparecerem",
+    "category": "CORPORATE",
+    "title": "Como eliminar os pop-ups de IA nos seus documentos do Google",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "impactScore": -5760,
-    "timeDeltaDesc": "-7 dias na contagem (Redução de ruído cognitivo)"
+    "timeDeltaDesc": "-7 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 5,
-    "category": "AI_SYNTH",
-    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os escreventes médicos de IA",
+    "category": "ECOLOGICAL",
+    "title": "Conheça os veterinários que combatem o comércio ilegal de vida selvagem",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "link": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
     "impactScore": -14400,
-    "timeDeltaDesc": "-6 dias na contagem (Humanização da tecnologia)"
+    "timeDeltaDesc": "-6 dias na contagem (Aproximação da era Replicante)"
   },
   {
     "id": 6,
-    "category": "SURVEILLANCE",
-    "title": "Trump prometeu divulgar os arquivos alienígenas. Os resultados foram ‘bem decepcionantes’",
+    "category": "AI_SYNTH",
+    "title": "Sou enfermeira. Isto é o que eu gostaria que os pacientes soubessem sobre os redatores médicos de IA",
     "source": "Wired Science",
-    "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
     "impactScore": -10080,
-    "timeDeltaDesc": "-5 dias na contagem (Desconfiança institucional)"
+    "timeDeltaDesc": "-5 dias na contagem (Aproximação da era Replicante)"
   }
 ]
